@@ -19,23 +19,19 @@
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="assets/nbb-latte-simple.webp"/>
-<img src="assets/nbb-latte-detailed.webp"/>
+<img src="assets/latte.webp"/>
 </details>
 <details>
 <summary>🪴 Frappé</summary>
-<img src="assets/nbb-frappe-simple.webp"/>
-<img src="assets/nbb-frappe-detailed.webp"/>
+<img src="assets/frappe.webp"/>
 </details>
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="assets/nbb-macchiato-simple.webp"/>
-<img src="assets/nbb-macchiato-detailed.webp"/>
+<img src="assets/macchiato.webp"/>
 </details>
 <details>
 <summary>🌿 Mocha</summary>
-<img src="assets/nbb-mocha-simple.webp"/>
-<img src="assets/nbb-mocha-detailed.webp"/>
+<img src="assets/mocha.webp"/>
 </details>
 
 ## Usage
@@ -45,11 +41,11 @@
 	- 🪴 Frappé: ``a<3A6b:B`lc<3A6d<3A6e:B`lf:B`lha]3ena]3ekYJg>ia]3ejYJg>oa]3elPLRnmm;STrY]69qiLR@pih:4``
 	- 🌺 Macchiato: ``a92Ljb7R0`c92Ljd92Lje7R0`f7R0`hb]?enb]?ekYJg;ib]?ejYJg;ob]?elRmG:mmKgVrY]ZEqk]BOpkHNF``
 	- 🌿 Mocha: ``a7Qh^b61PUc7Qh^d7Qh^e61PUf61PUhcMKdncMKdkYZg8icMKdjYZg8ocMKdlU>;EmmL;WrY^>QqnN:_plh^X``
-2. Open the app and go to **Preferences** > **Theme**.
-3. Press **Create new theme**.
-4. Press **Edit** on the new theme.
-5. Press **Import (Copy data from clipboard)**.
-6. Prss **Save theme** and close the theme editor window.
+2. Open the app and go to **Preferences** > **Theme**
+3. Press **Create new theme**
+4. Press **Edit** on the new theme
+5. Press **Import (Copy data from clipboard)**
+6. Press **Save theme** and close the theme editor window
 
 ## 💝 Thanks to
 
